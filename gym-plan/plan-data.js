@@ -1,0 +1,98 @@
+// Week starts Sunday (index 0 = Sunday, matches Date.getDay()).
+// 6-day Push / Pull / Legs split, repeated twice, Saturday rest.
+const GYM_PLAN = [
+  {
+    day: "Sunday",
+    type: "Push",
+    tag: "push",
+    focus: "Chest, Shoulders, Triceps",
+    exercises: [
+      { name: "Barbell Bench Press", sets: "4 x 6-8" },
+      { name: "Overhead Shoulder Press", sets: "3 x 8-10" },
+      { name: "Incline Dumbbell Press", sets: "3 x 10-12" },
+      { name: "Lateral Raises", sets: "3 x 12-15" },
+      { name: "Triceps Rope Pushdown", sets: "3 x 12-15" },
+      { name: "Dips", sets: "3 x 10-12" },
+    ],
+  },
+  {
+    day: "Monday",
+    type: "Pull",
+    tag: "pull",
+    focus: "Back, Biceps",
+    exercises: [
+      { name: "Deadlift", sets: "4 x 5-6" },
+      { name: "Pull-ups / Lat Pulldown", sets: "4 x 8-10" },
+      { name: "Barbell Row", sets: "3 x 8-10" },
+      { name: "Seated Cable Row", sets: "3 x 10-12" },
+      { name: "Face Pulls", sets: "3 x 15" },
+      { name: "Barbell Curl", sets: "3 x 10-12" },
+    ],
+  },
+  {
+    day: "Tuesday",
+    type: "Legs",
+    tag: "legs",
+    focus: "Quads, Hamstrings, Glutes, Calves",
+    exercises: [
+      { name: "Back Squat", sets: "4 x 6-8" },
+      { name: "Romanian Deadlift", sets: "3 x 8-10" },
+      { name: "Leg Press", sets: "3 x 10-12" },
+      { name: "Walking Lunges", sets: "3 x 12 (each leg)" },
+      { name: "Leg Curl", sets: "3 x 12" },
+      { name: "Standing Calf Raise", sets: "4 x 15" },
+    ],
+  },
+  {
+    day: "Wednesday",
+    type: "Push",
+    tag: "push",
+    focus: "Chest, Shoulders, Triceps",
+    exercises: [
+      { name: "Overhead Barbell Press", sets: "4 x 6-8" },
+      { name: "Flat Dumbbell Press", sets: "3 x 8-10" },
+      { name: "Cable Chest Fly", sets: "3 x 12-15" },
+      { name: "Arnold Press", sets: "3 x 10-12" },
+      { name: "Skull Crushers", sets: "3 x 10-12" },
+      { name: "Cable Lateral Raise", sets: "3 x 15" },
+    ],
+  },
+  {
+    day: "Thursday",
+    type: "Pull",
+    tag: "pull",
+    focus: "Back, Biceps",
+    exercises: [
+      { name: "Weighted Pull-ups", sets: "4 x 6-8" },
+      { name: "T-Bar Row", sets: "3 x 8-10" },
+      { name: "Single-Arm Dumbbell Row", sets: "3 x 10-12 (each arm)" },
+      { name: "Straight-Arm Pulldown", sets: "3 x 12-15" },
+      { name: "Hammer Curl", sets: "3 x 10-12" },
+      { name: "Reverse Pec Deck", sets: "3 x 15" },
+    ],
+  },
+  {
+    day: "Friday",
+    type: "Legs",
+    tag: "legs",
+    focus: "Quads, Hamstrings, Glutes, Calves",
+    exercises: [
+      { name: "Front Squat", sets: "4 x 6-8" },
+      { name: "Hip Thrust", sets: "3 x 10-12" },
+      { name: "Bulgarian Split Squat", sets: "3 x 10-12 (each leg)" },
+      { name: "Leg Extension", sets: "3 x 12-15" },
+      { name: "Seated Calf Raise", sets: "4 x 15" },
+      { name: "Plank", sets: "3 x 45-60 sec" },
+    ],
+  },
+  {
+    day: "Saturday",
+    type: "Rest",
+    tag: "rest",
+    focus: "Recovery",
+    exercises: [
+      { name: "Light walk or stretching", sets: "20-30 min" },
+      { name: "Foam rolling / mobility", sets: "10-15 min" },
+    ],
+  },
+];
